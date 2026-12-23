@@ -1,8 +1,10 @@
 code,stock,price
+BAN931422,instock,1900
 BAN932159,instock,1900
 BAN964561,instock,1900
 BAN970388,instock,2500
 BAN978382,instock,1800
+BAN981942,instock,1700
 BAN996695,instock,2200
 BANH576569-UP,instock,2000
 BANH577306-UP,instock,2700
@@ -134,11 +136,12 @@ BANH844876,instock,3000
 BANH845002,instock,2500
 BANH845019,instock,2500
 BANH845064,futurerelease,1700
-BANH845071,futurerelease,6500
 BANH845095,futurerelease,3800
 BANH845101,futurerelease,2500
 BANH845194,futurerelease,1000
 BANH847266,futurerelease,700
+BANH847426,futurerelease,2000
+BANH847433,futurerelease,2000
 BANS57778,instock,1380
 BANS57780,instock,1380
 BANS57792,instock,1380
